@@ -1,0 +1,13 @@
+Alimento_ID,Calorias_100g,Grasas_g,Grupo_Alimenticio
+ALM-001,45,0.5,Frutas
+ALM-002,52,0.8,Verduras
+ALM-003,38,0.3,Frutas
+ALM-004,60,1.0,Vegetales
+ALM-005,540,35.0,Frituras
+ALM-006,580,40.0,Chocolates
+ALM-007,520,32.0,Nueces
+ALM-008,600,42.0,Bollería
+ALM-009,210,8.0,Carnes Magras
+ALM-010,230,10.0,Quesos
+ALM-011,195,7.5,Pollo
+ALM-012,240,11.0,Pescado
